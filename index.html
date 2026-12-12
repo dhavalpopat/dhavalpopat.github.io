@@ -6,7 +6,7 @@
 
   <title>Dhaval Popat | Software Engineer | Cloud, Distributed Systems, AI</title>
   <meta name="description" content="Dhaval Popat is a software engineer at Microsoft focused on cloud infrastructure, distributed systems, virtualization, reliability, and applied AI systems. Formerly AWS EC2." />
-  <meta name="theme-color" content="#0b1020" />
+  <meta name="theme-color" content="#090d18" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Dhaval Popat | Software Engineer" />
@@ -36,798 +36,7 @@
     })();
   </script>
 
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #090d18;
-      --surface: rgba(18, 25, 43, .78);
-      --surface-strong: #11182a;
-      --surface-soft: rgba(255,255,255,.045);
-      --text: #f7f9fc;
-      --muted: #aab4c7;
-      --line: rgba(255,255,255,.10);
-      --accent: #7ee7d2;
-      --accent-2: #8ab4ff;
-      --accent-soft: rgba(126,231,210,.12);
-      --shadow: 0 24px 80px rgba(0,0,0,.28);
-      --max: 1180px;
-      --radius: 24px;
-      --radius-sm: 16px;
-    }
-
-    :root[data-theme="light"] {
-      color-scheme: light;
-      --bg: #f6f8fc;
-      --surface: rgba(255,255,255,.85);
-      --surface-strong: #ffffff;
-      --surface-soft: rgba(19,31,55,.04);
-      --text: #111827;
-      --muted: #5d6878;
-      --line: rgba(17,24,39,.10);
-      --accent: #087f6b;
-      --accent-2: #315fbd;
-      --accent-soft: rgba(8,127,107,.08);
-      --shadow: 0 24px 80px rgba(22,34,58,.10);
-    }
-
-    * { box-sizing: border-box; }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 92px;
-    }
-
-    body {
-      margin: 0;
-      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background:
-        radial-gradient(circle at 12% 5%, rgba(138,180,255,.13), transparent 30rem),
-        radial-gradient(circle at 88% 12%, rgba(126,231,210,.10), transparent 28rem),
-        var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: inherit; text-decoration: none; }
-    button, a { -webkit-tap-highlight-color: transparent; }
-
-    ::selection {
-      background: var(--accent);
-      color: #07100e;
-    }
-
-    .skip {
-      position: absolute;
-      left: -9999px;
-      top: 8px;
-      padding: 10px 14px;
-      background: var(--surface-strong);
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      z-index: 999;
-    }
-    .skip:focus { left: 12px; }
-
-    .shell {
-      width: min(calc(100% - 40px), var(--max));
-      margin: 0 auto;
-    }
-
-    .nav-wrap {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      padding: 14px 0 0;
-      pointer-events: none;
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      padding: 12px 14px 12px 18px;
-      border: 1px solid var(--line);
-      background: color-mix(in srgb, var(--surface-strong) 74%, transparent);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border-radius: 18px;
-      box-shadow: 0 10px 40px rgba(0,0,0,.08);
-      pointer-events: auto;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      letter-spacing: -.03em;
-    }
-
-    .brand-mark {
-      display: grid;
-      place-items: center;
-      width: 34px;
-      height: 34px;
-      border-radius: 11px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: #081019;
-      font-size: .86rem;
-      font-weight: 900;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .nav-links a,
-    .icon-btn {
-      padding: 9px 12px;
-      border-radius: 11px;
-      color: var(--muted);
-      font-size: .92rem;
-      transition: .2s ease;
-    }
-
-    .nav-links a:hover,
-    .nav-links a:focus-visible,
-    .icon-btn:hover,
-    .icon-btn:focus-visible {
-      color: var(--text);
-      background: var(--surface-soft);
-      outline: none;
-    }
-
-    .icon-btn {
-      border: 1px solid var(--line);
-      background: transparent;
-      cursor: pointer;
-      color: var(--text);
-      line-height: 1;
-    }
-
-    main { padding-bottom: 80px; }
-
-    .hero {
-      min-height: 74vh;
-      display: grid;
-      grid-template-columns: 1.3fr .7fr;
-      align-items: center;
-      gap: 38px;
-      padding: 58px 0 34px;
-    }
-
-    .hero-name {
-      margin: 0 0 8px;
-      font-size: clamp(2rem, 3.4vw, 2.75rem);
-      line-height: 1;
-      letter-spacing: -.045em;
-      font-weight: 880;
-    }
-
-    .hero-intro {
-      color: var(--muted);
-      font-weight: 650;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 7px 11px;
-      border: 1px solid var(--line);
-      background: var(--surface-soft);
-      border-radius: 999px;
-      color: var(--muted);
-      font-size: .9rem;
-      font-weight: 650;
-    }
-
-    .status-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 0 5px var(--accent-soft);
-    }
-
-    .hero-tagline {
-      max-width: 860px;
-      margin: 18px 0 18px;
-      font-size: clamp(2.75rem, 5.4vw, 5.15rem);
-      line-height: .98;
-      letter-spacing: -.06em;
-      font-weight: 860;
-    }
-
-    .gradient {
-      background: linear-gradient(115deg, var(--accent), var(--accent-2));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .hero-copy {
-      max-width: 760px;
-      margin: 0;
-      color: var(--muted);
-      font-size: clamp(1.05rem, 1.6vw, 1.28rem);
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 24px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      min-height: 46px;
-      padding: 0 16px;
-      border-radius: 13px;
-      border: 1px solid var(--line);
-      font-weight: 750;
-      transition: transform .2s ease, border-color .2s ease, background .2s ease;
-    }
-
-    .btn.primary {
-      background: var(--text);
-      color: var(--bg);
-      border-color: transparent;
-    }
-
-    .btn.secondary { background: var(--surface-soft); }
-
-    .btn:hover { transform: translateY(-2px); }
-
-    .hero-side {
-      display: grid;
-      gap: 14px;
-    }
-
-    .portrait-card {
-      position: relative;
-      overflow: hidden;
-      aspect-ratio: 4 / 4.55;
-      border: 1px solid var(--line);
-      border-radius: 28px;
-      background:
-        radial-gradient(circle at 50% 24%, var(--accent-soft), transparent 52%),
-        var(--surface);
-      box-shadow: var(--shadow);
-    }
-
-    .portrait-card img {
-      width: 100%;
-      height: 100%;
-      display: block;
-      object-fit: cover;
-      object-position: center 30%;
-    }
-
-    .portrait-card::after {
-      content: "";
-      position: absolute;
-      inset: 45% 0 0;
-      background: linear-gradient(to bottom, transparent, rgba(5, 10, 22, .62));
-      pointer-events: none;
-    }
-
-    .portrait-caption {
-      position: absolute;
-      left: 16px;
-      right: 16px;
-      bottom: 14px;
-      z-index: 2;
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      padding: 9px 11px;
-      border: 1px solid rgba(255,255,255,.13);
-      border-radius: 12px;
-      background: rgba(9,13,24,.62);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      color: #f7f9fc;
-      font-size: .78rem;
-      font-weight: 720;
-    }
-
-    .hero-panel {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-    }
-
-    .mini-card,
-    .card {
-      border: 1px solid var(--line);
-      background: var(--surface);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      box-shadow: var(--shadow);
-    }
-
-    .mini-card {
-      padding: 17px;
-      min-height: 108px;
-      border-radius: var(--radius-sm);
-    }
-
-    .mini-card strong {
-      display: block;
-      margin-bottom: 4px;
-      font-size: 1.45rem;
-      letter-spacing: -.04em;
-    }
-
-    .mini-card span {
-      color: var(--muted);
-      font-size: .92rem;
-    }
-
-    .section {
-      padding: 56px 0 20px;
-    }
-
-    .section-head {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      gap: 24px;
-      margin-bottom: 24px;
-    }
-
-    .section-kicker {
-      margin: 0 0 6px;
-      color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: .14em;
-      font-size: .76rem;
-      font-weight: 850;
-    }
-
-    h2 {
-      margin: 0;
-      font-size: clamp(2rem, 4vw, 3.2rem);
-      line-height: 1.05;
-      letter-spacing: -.045em;
-    }
-
-    .section-note {
-      max-width: 520px;
-      color: var(--muted);
-      font-size: .95rem;
-    }
-
-    .bento {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 14px;
-    }
-
-    .card {
-      position: relative;
-      overflow: hidden;
-      padding: 26px;
-      border-radius: var(--radius);
-    }
-
-    .card::after {
-      content: "";
-      position: absolute;
-      inset: auto -30% -70% 35%;
-      height: 190px;
-      background: radial-gradient(circle, var(--accent-soft), transparent 68%);
-      pointer-events: none;
-    }
-
-    .span-4 { grid-column: span 4; }
-    .span-5 { grid-column: span 5; }
-    .span-6 { grid-column: span 6; }
-    .span-7 { grid-column: span 7; }
-    .span-8 { grid-column: span 8; }
-    .span-12 { grid-column: span 12; }
-
-    .metric {
-      min-height: 160px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .metric-value {
-      font-size: clamp(2rem, 4.5vw, 3.6rem);
-      line-height: .9;
-      font-weight: 900;
-      letter-spacing: -.06em;
-    }
-
-    .metric-label {
-      color: var(--muted);
-      font-size: .92rem;
-    }
-
-    .card-label {
-      margin-bottom: 14px;
-      color: var(--muted);
-      font-size: .78rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: .12em;
-    }
-
-    .card h3 {
-      margin: 0 0 10px;
-      font-size: 1.45rem;
-      letter-spacing: -.025em;
-    }
-
-    .card p {
-      margin: 0;
-      color: var(--muted);
-    }
-
-    .work-card {
-      cursor: pointer;
-      transition: transform .2s ease, border-color .2s ease, background .2s ease;
-    }
-
-    .work-card:hover,
-    .work-card:focus-visible {
-      transform: translateY(-3px);
-      border-color: color-mix(in srgb, var(--accent) 42%, var(--line));
-      outline: none;
-    }
-
-    .work-card .card-action {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      margin-top: 20px;
-      padding-top: 14px;
-      border-top: 1px solid var(--line);
-      color: var(--accent);
-      font-size: .82rem;
-      font-weight: 800;
-    }
-
-    .work-card .card-arrow {
-      display: inline-block;
-      transition: transform .2s ease;
-    }
-
-    .work-card:hover .card-arrow,
-    .work-card:focus-visible .card-arrow {
-      transform: translateX(4px);
-    }
-
-    dialog.work-dialog {
-      width: min(calc(100% - 28px), 720px);
-      max-height: min(82vh, 760px);
-      padding: 0;
-      overflow: auto;
-      border: 1px solid var(--line);
-      border-radius: 26px;
-      background: var(--surface-strong);
-      color: var(--text);
-      box-shadow: 0 30px 120px rgba(0,0,0,.48);
-    }
-
-    dialog.work-dialog::backdrop {
-      background: rgba(3, 7, 18, .72);
-      backdrop-filter: blur(6px);
-      -webkit-backdrop-filter: blur(6px);
-    }
-
-    .dialog-inner {
-      padding: 28px;
-    }
-
-    .dialog-top {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 22px;
-      margin-bottom: 22px;
-    }
-
-    .dialog-top h3 {
-      margin: 4px 0 0;
-      font-size: clamp(1.65rem, 4vw, 2.35rem);
-      line-height: 1.05;
-      letter-spacing: -.04em;
-    }
-
-    .dialog-close {
-      flex: 0 0 auto;
-      width: 38px;
-      height: 38px;
-      display: grid;
-      place-items: center;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      background: var(--surface-soft);
-      color: var(--text);
-      cursor: pointer;
-      font-size: 1.2rem;
-    }
-
-    .dialog-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-      margin: 20px 0;
-    }
-
-    .dialog-fact {
-      padding: 17px;
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      background: var(--surface-soft);
-    }
-
-    .dialog-fact strong {
-      display: block;
-      margin-bottom: 6px;
-      font-size: .8rem;
-      color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: .08em;
-    }
-
-    .dialog-fact span {
-      color: var(--muted);
-      font-size: .92rem;
-    }
-
-    .dialog-note {
-      margin-top: 18px;
-      padding: 17px 18px;
-      border-left: 3px solid var(--accent);
-      border-radius: 0 14px 14px 0;
-      background: var(--accent-soft);
-      color: var(--muted);
-    }
-
-    .pill-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 18px;
-    }
-
-    .pill {
-      padding: 6px 9px;
-      border: 1px solid var(--line);
-      background: var(--surface-soft);
-      border-radius: 999px;
-      color: var(--muted);
-      font-size: .78rem;
-      font-weight: 700;
-    }
-
-    .experience-list {
-      display: grid;
-      gap: 14px;
-    }
-
-    .experience {
-      display: grid;
-      grid-template-columns: 220px 1fr;
-      gap: 26px;
-      padding: 28px;
-      border: 1px solid var(--line);
-      background: var(--surface);
-      border-radius: var(--radius);
-    }
-
-    .role-meta {
-      color: var(--muted);
-      font-size: .9rem;
-    }
-
-    .company {
-      margin: 0 0 3px;
-      font-size: 1.25rem;
-      font-weight: 850;
-      letter-spacing: -.025em;
-    }
-
-    .role-title {
-      margin: 0 0 10px;
-      color: var(--accent);
-      font-weight: 750;
-    }
-
-    .experience ul {
-      margin: 0;
-      padding-left: 1.2rem;
-      color: var(--muted);
-    }
-
-    .experience li + li { margin-top: 10px; }
-    .experience strong { color: var(--text); }
-
-    .skills {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-    }
-
-    .skill-group {
-      padding: 22px;
-      border: 1px solid var(--line);
-      background: var(--surface);
-      border-radius: var(--radius-sm);
-    }
-
-    .skill-group h3 {
-      margin: 0 0 12px;
-      font-size: 1rem;
-    }
-
-    .skill-group p {
-      margin: 0;
-      color: var(--muted);
-      font-size: .93rem;
-    }
-
-    .education {
-      display: grid;
-      gap: 12px;
-    }
-
-    .edu-row {
-      display: flex;
-      justify-content: space-between;
-      gap: 24px;
-      padding: 20px 22px;
-      border: 1px solid var(--line);
-      background: var(--surface);
-      border-radius: var(--radius-sm);
-    }
-
-    .edu-row strong { display: block; }
-    .edu-row span { color: var(--muted); font-size: .9rem; }
-
-    .contact-card {
-      display: grid;
-      grid-template-columns: 1.4fr .6fr;
-      align-items: end;
-      gap: 24px;
-      padding: 38px;
-      border-radius: 30px;
-      border: 1px solid var(--line);
-      background:
-        linear-gradient(135deg, var(--accent-soft), transparent 48%),
-        var(--surface);
-      box-shadow: var(--shadow);
-    }
-
-    .contact-card h2 {
-      max-width: 760px;
-      margin-bottom: 12px;
-    }
-
-    .contact-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      gap: 10px;
-    }
-
-    footer {
-      padding: 34px 0 50px;
-      color: var(--muted);
-      font-size: .86rem;
-    }
-
-    .back-to-top {
-      position: fixed;
-      right: 22px;
-      bottom: 22px;
-      width: 44px;
-      height: 44px;
-      display: grid;
-      place-items: center;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      background: color-mix(in srgb, var(--surface-strong) 82%, transparent);
-      color: var(--text);
-      box-shadow: var(--shadow);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      cursor: pointer;
-      opacity: 0;
-      pointer-events: none;
-      transform: translateY(8px);
-      transition: opacity .2s ease, transform .2s ease, background .2s ease;
-      z-index: 95;
-    }
-
-    .back-to-top.visible {
-      opacity: 1;
-      pointer-events: auto;
-      transform: none;
-    }
-
-    .back-to-top:hover,
-    .back-to-top:focus-visible {
-      background: var(--surface-strong);
-      outline: none;
-    }
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(14px);
-      transition: opacity .55s ease, transform .55s ease;
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: none;
-    }
-
-    @media (max-width: 880px) {
-      .nav-links a { display: none; }
-      .hero {
-        min-height: auto;
-        grid-template-columns: 1fr;
-        padding-top: 64px;
-      }
-      .hero-side {
-        max-width: 560px;
-        margin: 0 auto;
-      }
-      .portrait-card {
-        aspect-ratio: 4 / 4.2;
-      }
-      .hero-panel {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .span-4, .span-5, .span-6, .span-7, .span-8 { grid-column: span 12; }
-      .experience { grid-template-columns: 1fr; }
-      .skills { grid-template-columns: 1fr; }
-      .contact-card { grid-template-columns: 1fr; }
-      .contact-links { justify-content: flex-start; }
-    }
-
-    @media (max-width: 560px) {
-      .shell { width: min(calc(100% - 24px), var(--max)); }
-      nav { padding-left: 12px; }
-      .brand span:last-child { display: none; }
-      .hero { padding-top: 52px; }
-      .hero-tagline { font-size: clamp(2.45rem, 12.5vw, 4rem); }
-      .hero-panel { grid-template-columns: 1fr 1fr; }
-      .mini-card { padding: 18px; }
-      .mini-card strong { font-size: 1.35rem; }
-      .card, .experience { padding: 22px; }
-      .section { padding-top: 44px; }
-      .section-head { align-items: start; flex-direction: column; }
-      .edu-row { flex-direction: column; gap: 6px; }
-      .contact-card { padding: 26px; }
-      .dialog-grid { grid-template-columns: 1fr; }
-      .dialog-inner { padding: 22px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after {
-        scroll-behavior: auto !important;
-        animation: none !important;
-        transition: none !important;
-      }
-      .reveal { opacity: 1; transform: none; }
-    }
-  </style>
+  <link rel="stylesheet" href="./assets/site.css" />
 
   <script type="application/ld+json">
   {
@@ -900,521 +109,210 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <div class="nav-wrap">
-    <div class="shell">
-      <nav aria-label="Primary navigation">
-        <a class="brand" href="#top" aria-label="Dhaval Popat home">
-          <span class="brand-mark">DP</span>
-          <span>Dhaval Popat</span>
-        </a>
-
-        <div class="nav-links">
-          <a href="#work">Work</a>
-          <a href="#experience">Experience</a>
-          <a href="#skills">Skills</a>
-          <a href="#education">Education</a>
-          <a href="./archive.html">Archive</a>
-          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">◐</button>
-        </div>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="site-name" href="./"><span class="mark" aria-hidden="true">DP</span><span class="site-label">Dhaval Popat</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="./archive.html">Archive</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">◐</button>
       </nav>
-    </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="name">
+        <div class="hero-text">
+          <h1 id="name">Dhaval Popat</h1>
+          <p class="role">Software Engineer @ Microsoft · San Jose, CA</p>
+          <p class="lede">I build cloud systems that scale, and AI systems that turn complex problems into reliable software.</p>
+          <p class="muted">
+            I work across distributed systems, cloud infrastructure, virtualization, reliability, and applied AI.
+            Today I build Azure Local at Microsoft. Before that, I worked on EC2 host provisioning at AWS.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="mailto:dhavalpopat10@gmail.com">Email me</a>
+            <a class="btn" href="https://www.linkedin.com/in/dhavalpopat" rel="noopener">LinkedIn</a>
+            <a class="btn" href="https://github.com/dhavalpopat" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <img class="portrait" src="./images/dhaval/dhaval-portrait.webp" alt="Portrait of Dhaval Popat" width="840" height="1050" fetchpriority="high" />
+      </section>
+
+      <ul class="stats" aria-label="Highlights">
+        <li><strong>300K+</strong><span>VMs running on infrastructure I architected</span></li>
+        <li><strong>3,400+</strong><span>GPU VMs on my virtualization design</span></li>
+        <li><strong>$100M</strong><span>EC2 capacity recovered at AWS</span></li>
+        <li><strong>45%</strong><span>MTTR reduction across 26 engineers</span></li>
+      </ul>
+
+      <section id="work" aria-labelledby="work-title">
+        <h2 id="work-title">Selected work</h2>
+
+        <div class="cases">
+          <article class="case">
+          <p class="meta">Microsoft · Azure Local</p>
+          <h3>Guest management for 300K+ VMs</h3>
+          <p>
+            I architected and launched a security-first, low-privilege, event-driven microservice over Hyper-V sockets
+            that lets Azure Local safely perform operations inside customer VMs. It became the foundation for in-guest
+            operations rather than a one-off feature.
+          </p>
+          <dl class="facts">
+            <div><dt>Scale</dt><dd>300K+ VMs across 20K+ clusters</dd></div>
+            <div><dt>Performance</dt><dd>~1.4M daily validations at &lt;1 ms latency</dd></div>
+            <div><dt>Design</dt><dd>Least privilege, event-driven, Hyper-V sockets</dd></div>
+            <div><dt>My role</dt><dd>Architecture, launch, and platform ownership</dd></div>
+          </dl>
+        </article>
+
+          <article class="case">
+          <p class="meta">Microsoft · Virtualization</p>
+          <h3>GPU virtualization, from zero to one</h3>
+          <p>
+            I led design and delivery as the subject-matter expert for 7 teams, building a reusable GPU virtualization
+            architecture that other teams could adopt instead of one bespoke implementation per workload.
+          </p>
+          <dl class="facts">
+            <div><dt>Scale</dt><dd>3,400+ GPU VMs</dd></div>
+            <div><dt>Workloads</dt><dd>AVD, AI inference, confidential computing</dd></div>
+            <div><dt>Reuse</dt><dd>Adopted by Hybrid AKS, saving 3+ months</dd></div>
+            <div><dt>My role</dt><dd>Technical lead across 7 teams</dd></div>
+          </dl>
+        </article>
+
+          <article class="case">
+          <p class="meta">Microsoft · Applied AI</p>
+          <h3>A RAG-powered CI agent</h3>
+          <p>
+            I built a multi-node validation platform and layered an agent on top that goes past summarizing logs:
+            it performs root-cause analysis, files bugs, and drafts fix PRs. A companion LLM PR validator uses
+            multi-sample voting and structural verification to catch API test failures before merge.
+          </p>
+          <dl class="facts">
+            <div><dt>Validation</dt><dd>13 configurations, ~950 nightly tests</dd></div>
+            <div><dt>Outcome</dt><dd>Regression resolution cut from ~8 hours to 1–2 hours</dd></div>
+            <div><dt>PR validator</dt><dd>10+ findings a week, 93% developer fix rate</dd></div>
+            <div><dt>Stack</dt><dd>RAG, LLM evaluation, CI/CD automation</dd></div>
+          </dl>
+        </article>
+
+          <article class="case">
+          <p class="meta">AWS · EC2</p>
+          <h3>Recovering stranded EC2 capacity</h3>
+          <p>
+            In EC2 host provisioning, correctness bugs turn directly into capacity that can't be sold. I engineered
+            fleet-wide automated remediation, and a reconciler that compares authoritative inventory with provisioned
+            host state and repairs mismatches instead of just reporting them.
+          </p>
+          <dl class="facts">
+            <div><dt>Capacity recovered</dt><dd>$100M in CAPEX</dd></div>
+            <div><dt>Reconciliation</dt><dd>5M+ requests/hour, $20M saved</dd></div>
+            <div><dt>Failure reduction</dt><dd>A key provisioning-failure cohort down ~75%</dd></div>
+            <div><dt>Stack</dt><dd>Distributed workflows, SQS, DynamoDB</dd></div>
+          </dl>
+        </article>
+        </div>
+
+        <p class="more">Earlier internships, research, and academic projects are in the <a href="./archive.html">archive</a>.</p>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        <ol class="timeline">
+          <li>
+            <div class="when">Feb 2022 – Present</div>
+            <div>
+              <h3>Software Engineer II, Microsoft</h3>
+              <p class="where">Azure Local · Mountain View, CA / Redmond, WA</p>
+              <ul>
+                <li>Delivered zero-downtime VM memory resizing, adopted by 700+ enterprise customers and eliminating 1,000+ maintenance windows a month.</li>
+                <li>Standardized Kusto/ADX self-service diagnostics and remediation, cutting MTTR by 45% across 26 engineers.</li>
+                <li>Scaled AI-assisted engineering with reusable MCP tooling, Copilot skills, and agent guardrails; mentored 6+ engineers.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when">Jul 2019 – Feb 2022</div>
+            <div>
+              <h3>Software Development Engineer, Amazon Web Services</h3>
+              <p class="where">EC2 host provisioning · Seattle, WA</p>
+              <ul>
+                <li>Expanded EC2 into 4 new AWS Regions by bootstrapping host-provisioning microservices.</li>
+                <li>Designed SQS-backed workflows that gave long-running provisioning end-to-end lifecycle visibility.</li>
+                <li>Cut production investigation time by ~50% by modernizing logging for a Tier-1, high-TPS host inventory service.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when">Oct 2018 – May 2019</div>
+            <div>
+              <h3>Student Research Intern, NYU Langone Health</h3>
+              <p class="where">New York, NY</p>
+              <ul>
+                <li>Fine-tuned Faster R-CNN (Inception v2) in TensorFlow to verify tDCS headset placement from a webcam, for an MS clinical trial enrolling 120 patients.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <dl class="skills">
+          <dt>Languages</dt><dd>Go, Python, Java, C#, JavaScript, SQL, PowerShell</dd>
+          <dt>Systems</dt><dd>Microservices, low latency, high throughput, caching, consistency models, high availability, fault tolerance</dd>
+          <dt>Cloud</dt><dd>Azure, AWS, Kubernetes, Docker, Hyper-V, WMI, ARM / REST APIs, gRPC, CI/CD</dd>
+          <dt>AI and agents</dt><dd>Agentic AI, MCP, RAG, LLM evaluation, agent guardrails, Copilot</dd>
+          <dt>Data</dt><dd>DynamoDB, RDS, PostgreSQL, MySQL, SQL Server, Azure Data Explorer, telemetry and diagnostics</dd>
+        </dl>
+      </section>
+
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <ol class="timeline">
+          <li>
+            <div class="when">2019</div>
+            <div>
+              <h3>MS in Computer Science, New York University</h3>
+              <p class="where">GPA 3.78/4.0</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2017</div>
+            <div>
+              <h3>BE in Information Technology, University of Mumbai</h3>
+              <p class="where">Publication: <a href="https://link.springer.com/chapter/10.1007/978-981-10-5523-2_13" rel="noopener">Music Playlist Generation Using Facial Expression Analysis and Task Extraction</a>, Springer LNNS</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p>
+          I'm always happy to talk with engineers and teams working on hard problems in cloud infrastructure,
+          distributed systems, or AI developer tooling.
+        </p>
+        <ul class="links">
+          <li><a href="mailto:dhavalpopat10@gmail.com">dhavalpopat10@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/dhavalpopat" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/dhavalpopat" rel="noopener">GitHub</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">© <span id="year">2026</span> Dhaval Popat</footer>
   </div>
-
-  <main id="main">
-    <section class="shell hero" id="top">
-      <div>
-        <h1 class="hero-name"><span class="hero-intro">Hi, I’m</span> Dhaval Popat.</h1>
-        <div class="eyebrow"><span class="status-dot"></span> Software Engineer @ Microsoft · San Jose, CA</div>
-
-        <p class="hero-tagline">
-          I build cloud systems that <span class="gradient">scale</span> and AI systems that turn complex problems into reliable software.
-        </p>
-
-        <p class="hero-copy">
-          I work across distributed systems, cloud infrastructure, virtualization, reliability, and applied AI.
-          Today I build Azure Local at Microsoft. Previously, I worked on EC2 host provisioning systems at AWS.
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn primary" href="#experience">View experience <span aria-hidden="true">↓</span></a>
-          <a class="btn secondary" href="https://www.linkedin.com/in/dhavalpopat" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a class="btn secondary" href="https://github.com/dhavalpopat" target="_blank" rel="noopener">GitHub ↗</a>
-        </div>
-      </div>
-
-      <aside class="hero-side" aria-label="About Dhaval and career highlights">
-        <div class="portrait-card">
-          <img src="./images/dhaval/dhaval-portrait.webp" alt="Portrait of Dhaval Popat" width="840" height="1050" fetchpriority="high" decoding="async" />
-          <div class="portrait-caption">
-            <span class="status-dot"></span>
-            <span>Cloud · Distributed Systems · AI</span>
-          </div>
-        </div>
-
-        <div class="hero-panel">
-          <div class="mini-card">
-            <strong>300K+</strong>
-            <span>VMs supported</span>
-          </div>
-          <div class="mini-card">
-            <strong>3,400+</strong>
-            <span>GPU VMs enabled</span>
-          </div>
-          <div class="mini-card">
-            <strong>$100M</strong>
-            <span>EC2 CAPEX recovered</span>
-          </div>
-          <div class="mini-card">
-            <strong>45%</strong>
-            <span>MTTR reduction</span>
-          </div>
-        </div>
-      </aside>
-    </section>
-
-    <section class="shell section reveal" id="work">
-      <div class="section-head">
-        <div>
-          <p class="section-kicker">Selected work</p>
-          <h2>Systems, platforms, and engineering leverage.</h2>
-        </div>
-        <p class="section-note">
-          A curated view of the work that best represents my current focus. Select a project card for architecture context, scale, and a little more of the story.
-        </p>
-      </div>
-
-      <div class="bento">
-        <article class="card metric span-4">
-          <div class="metric-value">300K+</div>
-          <div class="metric-label">VMs powered by Azure Local guest management infrastructure</div>
-        </article>
-
-        <article class="card metric span-4">
-          <div class="metric-value">3,400+</div>
-          <div class="metric-label">GPU VMs supported by reusable virtualization architecture</div>
-        </article>
-
-        <article class="card metric span-4">
-          <div class="metric-value">$100M</div>
-          <div class="metric-label">EC2 CAPEX recovered through fleet wide automated remediation</div>
-        </article>
-
-        <article class="card span-7 work-card" role="button" tabindex="0" data-dialog="guest management-dialog" aria-label="View details about Azure Local guest management">
-          <div class="card-label">Platform architecture · Microsoft</div>
-          <h3>Azure Local guest management</h3>
-          <p>
-            Architected and launched a security first, low privilege event driven microservice over Hyper V sockets,
-            processing ~1.4M daily validations at &lt;1 ms latency across 300K+ VMs and 20K+ clusters.
-          </p>
-          <div class="pill-row">
-            <span class="pill">Distributed Systems</span>
-            <span class="pill">Hyper V</span>
-            <span class="pill">Low Latency</span>
-            <span class="pill">Security</span>
-          </div>
-          <div class="card-action"><span>View details</span><span class="card-arrow" aria-hidden="true">→</span></div>
-        </article>
-
-        <article class="card span-5 work-card" role="button" tabindex="0" data-dialog="cicd-dialog" aria-label="View details about the RAG powered CI/CD platform">
-          <div class="card-label">AI systems · Microsoft</div>
-          <h3>RAG powered CI/CD platform</h3>
-          <p>
-            Established validation across 13 configurations and ~950 nightly tests; a RAG powered agent automated RCA,
-            bug filing, and draft PR generation, reducing regression resolution from ~8 hours to 1 to 2 hours.
-          </p>
-          <div class="pill-row">
-            <span class="pill">RAG</span>
-            <span class="pill">LLMs</span>
-            <span class="pill">CI/CD</span>
-            <span class="pill">Automation</span>
-          </div>
-          <div class="card-action"><span>View details</span><span class="card-arrow" aria-hidden="true">→</span></div>
-        </article>
-
-        <article class="card span-5 work-card" role="button" tabindex="0" data-dialog="gpu-dialog" aria-label="View details about GPU virtualization">
-          <div class="card-label">Virtualization · Microsoft</div>
-          <h3>0 to 1 GPU virtualization</h3>
-          <p>
-            Led design and delivery as SME for 7 teams. The reusable architecture supports 3,400+ GPU VMs across AVD,
-            AI inference, and confidential computing; Hybrid AKS adoption saved 3+ months.
-          </p>
-          <div class="pill-row">
-            <span class="pill">GPU</span>
-            <span class="pill">Virtualization</span>
-            <span class="pill">High Availability</span>
-          </div>
-          <div class="card-action"><span>View details</span><span class="card-arrow" aria-hidden="true">→</span></div>
-        </article>
-
-        <article class="card span-7 work-card" role="button" tabindex="0" data-dialog="aws-dialog" aria-label="View details about EC2 capacity recovery and reconciliation">
-          <div class="card-label">Fleet scale systems · AWS</div>
-          <h3>EC2 capacity recovery and reconciliation</h3>
-          <p>
-            Engineered fleet wide remediation that recovered $100M in CAPEX and architected an IP state reconciliation
-            framework processing 5M+ requests/hour that saved $20M.
-          </p>
-          <div class="pill-row">
-            <span class="pill">EC2</span>
-            <span class="pill">Reconciliation</span>
-            <span class="pill">5M+ req/hr</span>
-          </div>
-          <div class="card-action"><span>View details</span><span class="card-arrow" aria-hidden="true">→</span></div>
-        </article>
-
-        <article class="card span-7 work-card" role="button" tabindex="0" data-dialog="nyu-dialog" aria-label="View details about the NYU Langone tDCS computer vision project">
-          <div class="card-label">Applied ML · NYU Langone Health</div>
-          <h3>Computer vision for remotely supervised tDCS</h3>
-          <p>
-            Fine tuned Faster R CNN (Inception v2) in TensorFlow to automate webcam based verification of cranial
-            placement of a tDCS headset for an MS clinical trial enrolling 120 patients.
-          </p>
-          <div class="pill-row">
-            <span class="pill">TensorFlow</span>
-            <span class="pill">Computer Vision</span>
-            <span class="pill">Healthcare</span>
-          </div>
-          <div class="card-action"><span>View details</span><span class="card-arrow" aria-hidden="true">→</span></div>
-        </article>
-
-        <article class="card span-5">
-          <div class="card-label">Earlier work</div>
-          <h3>Internships, research, and academic projects</h3>
-          <p>
-            My earlier work spans computer vision, full stack systems, cloud applications, data science, and research.
-            I keep that history available without crowding the main portfolio.
-          </p>
-          <div class="hero-actions" style="margin-top:18px">
-            <a class="btn secondary" href="./archive.html">Explore archive →</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="shell section reveal" id="experience">
-      <div class="section-head">
-        <div>
-          <p class="section-kicker">Experience</p>
-          <h2>Where I’ve built.</h2>
-        </div>
-      </div>
-
-      <div class="experience-list">
-        <article class="experience">
-          <div>
-            <p class="company">Microsoft</p>
-            <p class="role-title">Software Engineer II</p>
-            <div class="role-meta">Feb 2022 to Present<br />Mountain View, CA / Redmond, WA</div>
-          </div>
-          <ul>
-            <li><strong>Led 0 to 1 GPU virtualization architecture</strong> as SME for 7 teams, supporting 3,400+ GPU VMs.</li>
-            <li><strong>Built applied AI systems</strong>, including a RAG powered CI agent and an LLM PR validator using multi sample voting and structural verification with a 93% developer fix rate.</li>
-            <li><strong>Delivered zero downtime VM memory resizing</strong>, adopted by 700+ enterprise customers and eliminating 1,000+ maintenance windows each month.</li>
-            <li><strong>Improved platform reliability</strong> with Kusto/ADX self service diagnostics and remediation, reducing MTTR by 45% across 26 engineers.</li>
-            <li><strong>Scaled AI assisted engineering</strong> by defining reusable MCP tooling, Copilot skills, and agent guardrails; drove adoption through org wide learning sessions and mentored 6+ engineers.</li>
-          </ul>
-        </article>
-
-        <article class="experience">
-          <div>
-            <p class="company">Amazon Web Services</p>
-            <p class="role-title">Software Development Engineer</p>
-            <div class="role-meta">Jul 2019 to Feb 2022<br />Seattle, WA</div>
-          </div>
-          <ul>
-            <li><strong>Recovered $100M in EC2 CAPEX</strong> through fleet wide remediation for unsellable host capacity.</li>
-            <li><strong>Saved $20M</strong> with an IP state reconciliation framework processing 5M+ requests/hour and automatically repairing mismatches.</li>
-            <li><strong>Designed asynchronous provisioning workflows</strong> with SQS to eliminate repeated manual monitoring and provide end to end lifecycle visibility.</li>
-            <li><strong>Expanded EC2 into 4 new AWS Regions</strong> by bootstrapping host provisioning microservices responsible for building and software validating hosts.</li>
-            <li><strong>Cut production investigation time by ~50%</strong> by modernizing real time logging for a Tier 1, high TPS EC2 host inventory service.</li>
-          </ul>
-        </article>
-
-        <article class="experience">
-          <div>
-            <p class="company">NYU Langone Health</p>
-            <p class="role-title">Student Research Intern</p>
-            <div class="role-meta">Oct 2018 to May 2019<br />New York, NY</div>
-          </div>
-          <ul>
-            <li>
-              <strong>Fine tuned Faster R CNN (Inception v2) in TensorFlow</strong> to automate webcam based verification
-              of cranial placement of a tDCS headset for an MS clinical trial enrolling 120 patients.
-            </li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section class="shell section reveal" id="skills">
-      <div class="section-head">
-        <div>
-          <p class="section-kicker">Technical toolkit</p>
-          <h2>What I work with.</h2>
-        </div>
-      </div>
-
-      <div class="skills">
-        <div class="skill-group">
-          <h3>Languages</h3>
-          <p>Go · Python · Java · C# · JavaScript · SQL · PowerShell</p>
-        </div>
-        <div class="skill-group">
-          <h3>Distributed Systems</h3>
-          <p>Microservices · Low Latency · High Throughput · Caching · Consistency Models · High Availability · Fault Tolerance</p>
-        </div>
-        <div class="skill-group">
-          <h3>Cloud and Platform</h3>
-          <p>Azure · AWS · Kubernetes · Docker · Hyper V · WMI · ARM / REST APIs · gRPC · CI/CD</p>
-        </div>
-        <div class="skill-group">
-          <h3>AI and Agents</h3>
-          <p>Agentic AI · MCP · RAG · LLM Evaluation · Agent Guardrails · Copilot · Autonomous CI Agents</p>
-        </div>
-        <div class="skill-group">
-          <h3>Data and Observability</h3>
-          <p>DynamoDB · RDS · PostgreSQL · MySQL · SQL Server · Azure Data Explorer · Telemetry & Diagnostics</p>
-        </div>
-        <div class="skill-group">
-          <h3>Current focus</h3>
-          <p>Cloud infrastructure · Virtualization · Reliability · AI assisted engineering · Applied AI</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="shell section reveal" id="education">
-      <div class="section-head">
-        <div>
-          <p class="section-kicker">Education and research</p>
-          <h2>Foundations.</h2>
-        </div>
-      </div>
-
-      <div class="education">
-        <div class="edu-row">
-          <div>
-            <strong>New York University</strong>
-            <span>Master of Science in Computer Science · GPA 3.78/4.0</span>
-          </div>
-          <strong>2019</strong>
-        </div>
-
-        <div class="edu-row">
-          <div>
-            <strong>University of Mumbai</strong>
-            <span>Bachelor of Engineering in Information Technology</span>
-          </div>
-          <strong>2017</strong>
-        </div>
-
-        <a class="edu-row" href="https://link.springer.com/chapter/10.1007/978-981-10-5523-2_13" target="_blank" rel="noopener">
-          <div>
-            <strong>Publication</strong>
-            <span>Music Playlist Generation Using Facial Expression Analysis and Task Extraction · Springer LNNS</span>
-          </div>
-          <strong>↗</strong>
-        </a>
-      </div>
-    </section>
-
-    <section class="shell section reveal" id="contact">
-      <div class="contact-card">
-        <div>
-          <p class="section-kicker">Connect</p>
-          <h2>Interested in cloud infrastructure, distributed systems, or AI developer tooling?</h2>
-          <p class="section-note">I’m always happy to connect with engineers and teams working on hard systems problems.</p>
-        </div>
-        <div class="contact-links">
-          <a class="btn primary" href="mailto:dhavalpopat10@gmail.com">Email me</a>
-          <a class="btn secondary" href="https://www.linkedin.com/in/dhavalpopat" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a class="btn secondary" href="https://github.com/dhavalpopat" target="_blank" rel="noopener">GitHub ↗</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-
-  <dialog class="work-dialog" id="guest management-dialog">
-    <div class="dialog-inner">
-      <div class="dialog-top">
-        <div>
-          <div class="card-label">Microsoft · Azure Local</div>
-          <h3>Azure Local guest management</h3>
-        </div>
-        <button class="dialog-close" type="button" aria-label="Close">×</button>
-      </div>
-      <p>
-        A foundational guest management layer for securely performing in guest operations at Azure Local scale.
-        I architected and launched the low privilege, event driven microservice over Hyper V sockets.
-      </p>
-      <div class="dialog-grid">
-        <div class="dialog-fact"><strong>Scale</strong><span>300K+ VMs across 20K+ clusters.</span></div>
-        <div class="dialog-fact"><strong>Performance</strong><span>~1.4M daily validations at &lt;1 ms latency.</span></div>
-        <div class="dialog-fact"><strong>Design focus</strong><span>Security first, low privilege, event driven communication.</span></div>
-        <div class="dialog-fact"><strong>My role</strong><span>Architecture, launch, and foundational platform ownership.</span></div>
-      </div>
-      <div class="dialog-note"><strong>Why it matters:</strong> this became foundational infrastructure for in guest operations rather than a one off feature.</div>
-    </div>
-  </dialog>
-
-  <dialog class="work-dialog" id="cicd-dialog">
-    <div class="dialog-inner">
-      <div class="dialog-top">
-        <div>
-          <div class="card-label">Microsoft · AI systems</div>
-          <h3>RAG powered CI/CD validation platform</h3>
-        </div>
-        <button class="dialog-close" type="button" aria-label="Close">×</button>
-      </div>
-      <p>
-        Built a multi node validation platform and layered AI assisted failure analysis on top so regressions could move
-        from detection to actionable diagnosis much faster.
-      </p>
-      <div class="dialog-grid">
-        <div class="dialog-fact"><strong>Validation scale</strong><span>13 configurations and ~950 nightly tests.</span></div>
-        <div class="dialog-fact"><strong>Automation</strong><span>RCA, bug filing, and draft PR generation.</span></div>
-        <div class="dialog-fact"><strong>Outcome</strong><span>Regression resolution reduced from ~8 hours to 1 to 2 hours.</span></div>
-        <div class="dialog-fact"><strong>Related work</strong><span>LLM PR validation using multi sample voting and structural verification.</span></div>
-      </div>
-      <div class="dialog-note"><strong>Engineering note:</strong> the agent automated downstream engineering actions: RCA, bug filing, and draft PR generation rather than stopping at log summarization.</div>
-    </div>
-  </dialog>
-
-  <dialog class="work-dialog" id="gpu-dialog">
-    <div class="dialog-inner">
-      <div class="dialog-top">
-        <div>
-          <div class="card-label">Microsoft · Virtualization</div>
-          <h3>0 to 1 GPU virtualization</h3>
-        </div>
-        <button class="dialog-close" type="button" aria-label="Close">×</button>
-      </div>
-      <p>
-        Led architecture and delivery for a reusable GPU virtualization foundation spanning multiple workloads and partner teams.
-      </p>
-      <div class="dialog-grid">
-        <div class="dialog-fact"><strong>Technical leadership</strong><span>SME for 7 cross functional teams.</span></div>
-        <div class="dialog-fact"><strong>Scale</strong><span>3,400+ GPU VMs.</span></div>
-        <div class="dialog-fact"><strong>Workloads</strong><span>AVD, AI inference, and confidential computing.</span></div>
-        <div class="dialog-fact"><strong>Reuse</strong><span>Hybrid AKS adopted the architecture, saving 3+ months.</span></div>
-      </div>
-      <div class="dialog-note"><strong>Why it matters:</strong> the goal was a platform other teams could adopt, not a bespoke implementation for one workload.</div>
-    </div>
-  </dialog>
-
-  <dialog class="work-dialog" id="aws-dialog">
-    <div class="dialog-inner">
-      <div class="dialog-top">
-        <div>
-          <div class="card-label">AWS · EC2 server platform</div>
-          <h3>Fleet remediation and IP state reconciliation</h3>
-        </div>
-        <button class="dialog-close" type="button" aria-label="Close">×</button>
-      </div>
-      <p>
-        Worked on EC2 host provisioning systems where correctness problems directly translated into stranded or unsellable capacity.
-        Two related systems automated fleet recovery and reconciled authoritative inventory with provisioned host state.
-      </p>
-      <div class="dialog-grid">
-        <div class="dialog-fact"><strong>Capacity recovery</strong><span>$100M in CAPEX recovered through fleet wide remediation.</span></div>
-        <div class="dialog-fact"><strong>Failure reduction</strong><span>A key provisioning failure cohort reduced by ~75%.</span></div>
-        <div class="dialog-fact"><strong>Reconciliation scale</strong><span>5M+ requests/hour.</span></div>
-        <div class="dialog-fact"><strong>Business impact</strong><span>$20M saved by automatically repairing IP state mismatches.</span></div>
-      </div>
-      <div class="dialog-note"><strong>Engineering note:</strong> the reconciler compared authoritative inventory with provisioned state and automatically repaired mismatches rather than only surfacing them.</div>
-    </div>
-  </dialog>
-
-  <dialog class="work-dialog" id="nyu-dialog">
-    <div class="dialog-inner">
-      <div class="dialog-top">
-        <div>
-          <div class="card-label">NYU Langone Health · Applied ML</div>
-          <h3>Computer vision for tDCS placement</h3>
-        </div>
-        <button class="dialog-close" type="button" aria-label="Close">×</button>
-      </div>
-      <p>
-        Fine tuned Faster R CNN with an Inception v2 backbone in TensorFlow to use webcam imagery for cranial placement verification
-        of a tDCS headset during remotely supervised treatment.
-      </p>
-      <div class="dialog-grid">
-        <div class="dialog-fact"><strong>Clinical scale</strong><span>MS clinical trial enrolling 120 patients.</span></div>
-        <div class="dialog-fact"><strong>Model</strong><span>Faster R CNN with Inception v2.</span></div>
-        <div class="dialog-fact"><strong>Input</strong><span>Webcam based visual verification.</span></div>
-        <div class="dialog-fact"><strong>Goal</strong><span>Reduce reliance on repeated manual placement checks.</span></div>
-      </div>
-      <div class="dialog-note"><strong>Why it stands out:</strong> this was an early example of applying computer vision directly inside a real clinical workflow.</div>
-    </div>
-  </dialog>
-
-  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
-
-  <footer class="shell">
-    © <span id="year"></span> Dhaval Popat · San Jose, CA
-  </footer>
 
   <script>
     const root = document.documentElement;
-    const themeButton = document.getElementById("theme-toggle");
-
-    themeButton.addEventListener("click", () => {
+    document.getElementById("theme-toggle").addEventListener("click", () => {
       const next = root.dataset.theme === "dark" ? "light" : "dark";
       root.dataset.theme = next;
       localStorage.setItem("theme", next);
     });
-
     document.getElementById("year").textContent = new Date().getFullYear();
-
-    const workCards = document.querySelectorAll(".work-card[data-dialog]");
-    const openWorkDialog = (card) => {
-      const dialog = document.getElementById(card.dataset.dialog);
-      if (dialog && typeof dialog.showModal === "function") dialog.showModal();
-    };
-
-    workCards.forEach((card) => {
-      card.addEventListener("click", () => openWorkDialog(card));
-      card.addEventListener("keydown", (event) => {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          openWorkDialog(card);
-        }
-      });
-    });
-
-    document.querySelectorAll(".work-dialog").forEach((dialog) => {
-      dialog.querySelector(".dialog-close").addEventListener("click", () => dialog.close());
-      dialog.addEventListener("click", (event) => {
-        const rect = dialog.getBoundingClientRect();
-        const outside =
-          event.clientX < rect.left || event.clientX > rect.right ||
-          event.clientY < rect.top || event.clientY > rect.bottom;
-        if (outside) dialog.close();
-      });
-    });
-
-    const backToTop = document.getElementById("back-to-top");
-    const syncBackToTop = () => {
-      backToTop.classList.toggle("visible", window.scrollY > 700);
-    };
-    window.addEventListener("scroll", syncBackToTop, { passive: true });
-    syncBackToTop();
-    backToTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
-
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduceMotion) {
-      document.querySelectorAll(".reveal").forEach(el => el.classList.add("visible"));
-    } else {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.12 });
-
-      document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
-    }
   </script>
 </body>
 </html>
