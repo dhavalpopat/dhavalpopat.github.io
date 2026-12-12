@@ -13,7 +13,8 @@ Personal portfolio for **Dhaval Popat**, a software engineer focused on cloud in
 - `archive.html` — earlier internships, research, academic projects, publications, and activities
 - `images/dhaval/dhaval-portrait.webp` — portrait (840×1050, about 2× its display size)
 - `images/dhaval/og-image.jpg` — 1200×630 social preview image for link unfurls
-- `images/dhaval/favicon.svg` — site favicon
+- `images/dhaval/favicon.svg` — site favicon (flat teal "DP" mark, matching the nav)
+- `favicon.ico`, `apple-touch-icon.png`, `images/dhaval/favicon-32.png`, `icon-192.png`, `icon-512.png`, `site.webmanifest` — icon fallbacks for older browsers, iOS, and Android home screens
 - `llms.txt` — plain-text profile for AI agents (keep it in sync with the homepage)
 - `robots.txt` and `sitemap.xml` — crawler hints
 
