@@ -10,7 +10,7 @@ Personal portfolio for **Dhaval Popat**, a software engineer focused on cloud in
 
 - `assets/site.css` — shared styles
 - `index.html` — curated homepage with selected work, experience, skills, education, and contact information
-- `archive.html` — academic and personal projects, publications, and activities
+- `projects.html` — Projects & Writing page: academic and personal projects, publications, and activities
 - `images/dhaval/dhaval-portrait.webp` — portrait (840×1050, about 2× its display size)
 - `images/dhaval/og-image.jpg` — 1200×630 social preview image for link unfurls
 - `images/dhaval/favicon.svg` — site favicon (white "DP" on deep teal)
@@ -47,7 +47,7 @@ The site is hosted with GitHub Pages. Push changes to the branch configured for 
 
 ## Content approach
 
-The homepage is deliberately curated around current senior-level engineering work. The full work history, including internships, is on the homepage, with older roles kept to one line. Projects, publications, and activities live in the archive.
+The homepage is deliberately curated around current senior-level engineering work. The full work history, including internships, is on the homepage, with older roles kept to one line. Projects, publications, and activities live on the Projects & Writing page.
 
 ## Updating content
 
@@ -56,7 +56,7 @@ When adding new work:
 1. Keep the homepage selective.
 2. Prefer measurable impact, architecture, and ownership over long task lists.
 3. Keep each Selected Work card to a short paragraph plus a few facts, and show each headline number only once.
-4. Keep older roles to a single line, and put projects, publications, and activities in `archive.html`.
+4. Keep older roles to a single line, and put projects, publications, and activities in `projects.html`.
 
 ## Contact
 

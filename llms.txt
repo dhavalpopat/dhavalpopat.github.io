@@ -14,7 +14,7 @@ This file is a plain-text summary of dhavalpopat.com for AI agents and other aut
 ## Pages
 
 - [Home](https://dhavalpopat.com/): selected work, experience, skills, education, and contact
-- [Archive](https://dhavalpopat.com/archive.html): academic and personal projects, publication, and activities
+- [Projects & Writing](https://dhavalpopat.com/projects.html): academic and personal projects, publication, and activities
 
 ## Experience
 

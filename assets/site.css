@@ -60,7 +60,7 @@ a:hover { color: var(--accent); text-decoration-color: currentColor; }
 .site-name { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; text-decoration: none; }
 .mark { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 9px; background: var(--accent); color: var(--bg); font-size: .8rem; font-weight: 800; }
 .site-nav { display: flex; align-items: center; gap: 20px; font-size: .95rem; }
-.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a { color: var(--muted); text-decoration: none; white-space: nowrap; }
 .site-nav a:hover { color: var(--text); }
 .theme-toggle {
   width: 32px; height: 32px; padding: 0; display: grid; place-items: center;
@@ -98,7 +98,7 @@ h2 { margin: 0 0 28px; font-size: .82rem; font-weight: 600; letter-spacing: .1em
 h3 { margin: 0 0 8px; font-size: 1.15rem; line-height: 1.35; font-weight: 600; letter-spacing: -.01em; }
 .meta { margin: 0 0 4px; color: var(--accent); font-size: .85rem; font-weight: 500; }
 
-/* Case studies and archive entries */
+/* Case studies and project entries */
 .cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .case { padding: 26px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
 .entry { padding: 0 0 28px; margin: 0 0 28px; border-bottom: 1px solid var(--line); max-width: var(--read); }
@@ -144,7 +144,7 @@ section > p, .more { max-width: var(--read); }
   body { font-size: 1rem; }
   .wrap { width: min(calc(100% - 32px), var(--max)); }
   .site-nav { gap: 14px; }
-  .site-label { display: none; }
+  .site-label, .nav-extra { display: none; }
   .portrait { width: 120px; }
   h1 { font-size: 2rem; }
   .case { padding: 22px; }
@@ -155,7 +155,7 @@ section > p, .more { max-width: var(--read); }
   .skills dd { margin-bottom: 10px; }
 }
 
-/* Archive page */
+/* Projects & Writing page */
 .page-head { padding: 72px 0 0; max-width: var(--read); }
 .page-head h1 { margin-bottom: 14px; }
 .page-head .role { margin: 0 0 6px; }
