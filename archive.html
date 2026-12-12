@@ -3,11 +3,15 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Archive — Dhaval Popat</title>
+  <title>Archive | Dhaval Popat</title>
   <meta name="description" content="Earlier internships, research, academic projects, publications, and activities from Dhaval Popat." />
-  <meta name="theme-color" content="#0b1020" />
+  <meta name="theme-color" content="#090d18" />
   <link rel="canonical" href="https://dhavalpopat.com/archive.html" />
-  <link rel="icon" type="image/svg+xml" href="./images/dhaval/favicon.svg" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/images/dhaval/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/dhaval/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
   <script>
     (() => {
       const saved = localStorage.getItem("theme");
@@ -15,201 +19,139 @@
       document.documentElement.dataset.theme = saved || (prefersLight ? "light" : "dark");
     })();
   </script>
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg:#090d18; --surface:rgba(18,25,43,.82); --surface-strong:#11182a;
-      --surface-soft:rgba(255,255,255,.045); --text:#f7f9fc; --muted:#aab4c7;
-      --line:rgba(255,255,255,.10); --accent:#7ee7d2; --accent-2:#8ab4ff;
-      --shadow:0 24px 80px rgba(0,0,0,.24); --max:1080px;
-    }
-    :root[data-theme="light"] {
-      color-scheme: light;
-      --bg:#f6f8fc; --surface:rgba(255,255,255,.88); --surface-strong:#fff;
-      --surface-soft:rgba(19,31,55,.04); --text:#111827; --muted:#5d6878;
-      --line:rgba(17,24,39,.10); --accent:#087f6b; --accent-2:#315fbd;
-      --shadow:0 24px 80px rgba(22,34,58,.10);
-    }
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
-    body{
-      margin:0; font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-      background:radial-gradient(circle at 10% 5%,rgba(138,180,255,.12),transparent 28rem),
-                 radial-gradient(circle at 88% 10%,rgba(126,231,210,.09),transparent 26rem),var(--bg);
-      color:var(--text); line-height:1.6; -webkit-font-smoothing:antialiased;
-    }
-    a{color:inherit;text-decoration:none}
-    .shell{width:min(calc(100% - 40px),var(--max));margin:0 auto}
-    .nav-wrap{position:sticky;top:0;z-index:100;padding:14px 0 0}
-    nav{
-      display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 14px 12px 18px;
-      border:1px solid var(--line);background:color-mix(in srgb,var(--surface-strong) 78%,transparent);
-      backdrop-filter:blur(18px);border-radius:18px
-    }
-    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.03em}
-    .brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;
-      background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#081019;font-size:.86rem;font-weight:900}
-    .nav-actions{display:flex;gap:8px;align-items:center}
-    .btn,.icon-btn{
-      border:1px solid var(--line);background:var(--surface-soft);color:var(--text);
-      border-radius:12px;padding:9px 12px;font-weight:700;cursor:pointer
-    }
-    .icon-btn{line-height:1}
-    header{padding:84px 0 42px}
-    .kicker{color:var(--accent);text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:850}
-    h1{margin:10px 0 16px;font-size:clamp(3rem,7vw,6rem);line-height:.95;letter-spacing:-.06em}
-    .lede{max-width:720px;color:var(--muted);font-size:1.08rem}
-    section{padding:38px 0}
-    h2{margin:0 0 18px;font-size:clamp(1.8rem,4vw,2.8rem);letter-spacing:-.04em}
-    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-    .card{
-      padding:24px;border:1px solid var(--line);background:var(--surface);
-      border-radius:22px;box-shadow:var(--shadow)
-    }
-    a.card{transition:transform .2s ease,border-color .2s ease}
-    a.card:hover,a.card:focus-visible{
-      transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 42%,var(--line));outline:none
-    }
-    .card h3{margin:0 0 6px;font-size:1.22rem}
-    .meta{color:var(--accent);font-size:.83rem;font-weight:760;margin-bottom:10px}
-    .card p,.card li{color:var(--muted)}
-    .card ul{margin:10px 0 0;padding-left:1.15rem}
-    .card li+li{margin-top:6px}
-    .tech{margin-top:14px;font-size:.82rem;color:var(--muted)}
-    .wide{grid-column:1/-1}
-    footer{padding:44px 0;color:var(--muted);font-size:.86rem}
-    @media(max-width:760px){.grid{grid-template-columns:1fr}.shell{width:min(calc(100% - 24px),var(--max))}header{padding-top:62px}}
-  </style>
+  <link rel="stylesheet" href="./assets/site.css" />
 </head>
 <body>
-  <div class="nav-wrap">
-    <div class="shell">
-      <nav>
-        <a class="brand" href="./index.html"><span class="brand-mark">DP</span><span>Dhaval Popat</span></a>
-        <div class="nav-actions">
-          <a class="btn" href="./index.html">← Home</a>
-          <button class="icon-btn" id="theme-toggle" aria-label="Toggle color theme">◐</button>
-        </div>
-      </nav>
-    </div>
-  </div>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <main class="shell">
-    <header>
-      <div class="kicker">Archive</div>
-      <h1>Earlier work, research, and projects.</h1>
-      <p class="lede">
+  <div class="wrap">
+    <header class="site-header">
+      <a class="site-name" href="./"><span class="mark" aria-hidden="true">DP</span><span class="site-label">Dhaval Popat</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="./#work">Work</a>
+        <a href="./#experience">Experience</a>
+        <a href="./archive.html" aria-current="page">Archive</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">◐</button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="page-head">
+      <p class="role">Archive</p>
+      <h1>Earlier work, research, and projects</h1>
+      <p class="muted">
         The homepage is intentionally curated around my current cloud, distributed-systems, and AI work.
         This page keeps the broader history: earlier internships, research, academic projects, publications, and activities.
       </p>
-    </header>
+      </div>
 
     <section>
       <h2>Earlier experience</h2>
-      <div class="grid">
-        <article class="card">
-          <div class="meta">NYU Langone Health · Feb 2018 — May 2018</div>
+      <div class="entries">
+        <article class="entry">
+          <p class="meta">NYU Langone Health · Feb 2018 to May 2018</p>
           <h3>Student Research Intern</h3>
           <p>Built an interactive desktop application enabling cognitively impaired patients to communicate through text and voice while collaborating with an interdisciplinary healthcare team.</p>
-          <div class="tech">Python · PyQt · TensorFlow · OpenCV</div>
+          <p class="tech">Python · PyQt · TensorFlow · OpenCV</p>
         </article>
 
-        <article class="card">
-          <div class="meta">Zebra Technologies · Summer 2018</div>
+        <article class="entry">
+          <p class="meta">Zebra Technologies · Summer 2018</p>
           <h3>Software Engineering Intern</h3>
           <p>Modernized a legacy desktop workflow into an ASP.NET MVC web application for inventory-order processing and implemented features that improved user productivity by ~65%.</p>
-          <div class="tech">C# · ASP.NET MVC · SQL Server · JavaScript · AJAX · REST APIs</div>
+          <p class="tech">C# · ASP.NET MVC · SQL Server · JavaScript · AJAX · REST APIs</p>
         </article>
 
-        <article class="card">
-          <div class="meta">Drishti Group · Summer 2017</div>
+        <article class="entry">
+          <p class="meta">Drishti Group · Summer 2017</p>
           <h3>Computer Vision Intern</h3>
           <p>Built a real-time surveillance system to detect and track people in deep-sea water, training on ~30,000 samples and achieving 85%+ detection accuracy; also developed a facial-recognition attendance system exceeding 90% accuracy.</p>
-          <div class="tech">Python · OpenCV · Django · Computer Vision</div>
+          <p class="tech">Python · OpenCV · Django · Computer Vision</p>
         </article>
       </div>
     </section>
 
     <section>
       <h2>Selected academic & personal projects</h2>
-      <div class="grid">
-        <article class="card">
-          <div class="meta">Cloud Computing · 2018</div>
+      <div class="entries">
+        <article class="entry">
+          <p class="meta">Cloud Computing · 2018</p>
           <h3>Holiday Planner</h3>
           <p>Built a cloud application for planning travel itineraries with flight, attraction, event, weather, preference, and history-based recommendations.</p>
-          <div class="tech">AWS Lambda · DynamoDB · ElastiCache · Cognito · CloudWatch</div>
+          <p class="tech">AWS Lambda · DynamoDB · ElastiCache · Cognito · CloudWatch</p>
         </article>
 
-        <article class="card">
-          <div class="meta">Cloud Computing · 2018</div>
+        <article class="entry">
+          <p class="meta">Cloud Computing · 2018</p>
           <h3>AI Customer Service Chatbot</h3>
           <p>Developed a scalable conversational restaurant-recommendation engine using serverless AWS services, event-driven queues, and messaging.</p>
-          <div class="tech">Lambda · API Gateway · Cognito · Lex · SQS · SNS</div>
+          <p class="tech">Lambda · API Gateway · Cognito · Lex · SQS · SNS</p>
         </article>
 
-        <a class="card" href="https://github.com/dhavalpopat/event-finder" target="_blank" rel="noopener">
-          <div class="meta">Full Stack Development · 2018 · GitHub ↗</div>
-          <h3>Event Finder</h3>
+        <article class="entry">
+          <p class="meta">Full Stack Development · 2018 · GitHub</p>
+          <h3><a href="https://github.com/dhavalpopat/event-finder" rel="noopener">Event Finder</a></h3>
           <p>Built authenticated APIs and role-based authorization for a local-events application with D3-powered map visualization.</p>
-          <div class="tech">Node.js · Express · REST APIs · NeDB · D3.js</div>
-        </a>
+          <p class="tech">Node.js · Express · REST APIs · NeDB · D3.js</p>
+        </article>
 
-        <a class="card" href="https://github.com/dhavalpopat/mask.it" target="_blank" rel="noopener">
-          <div class="meta">Computer Vision · 2018 · GitHub ↗</div>
-          <h3>Mask.IT</h3>
+        <article class="entry">
+          <p class="meta">Computer Vision · 2018 · GitHub</p>
+          <h3><a href="https://github.com/dhavalpopat/mask.it" rel="noopener">Mask.IT</a></h3>
           <p>Detected faces and landmarks, morphed masks with nonlinear alignment, and overlaid them with Lanczos interpolation and alpha blending.</p>
-          <div class="tech">Python · OpenCV · HOG · SVM</div>
-        </a>
+          <p class="tech">Python · OpenCV · HOG · SVM</p>
+        </article>
 
-        <article class="card">
-          <div class="meta">Big Data Analytics · 2018</div>
+        <article class="entry">
+          <p class="meta">Big Data Analytics · 2018</p>
           <h3>Music Analytics & Genre Recognition</h3>
           <p>Built a data pipeline across web and HDF5 sources, processed data on Amazon EMR, and trained a random-forest genre classifier.</p>
-          <div class="tech">PySpark · Scala · MLlib · AWS EMR</div>
+          <p class="tech">PySpark · Scala · MLlib · AWS EMR</p>
         </article>
 
-        <a class="card" href="https://github.com/dhavalpopat/sense.me" target="_blank" rel="noopener">
-          <div class="meta">Data Science · 2017 · GitHub ↗</div>
-          <h3>Sense.Me</h3>
+        <article class="entry">
+          <p class="meta">Data Science · 2017 · GitHub</p>
+          <h3><a href="https://github.com/dhavalpopat/sense.me" rel="noopener">Sense.Me</a></h3>
           <p>Analyzed smartphone sensing and workload data to model sleep, conversation, activity, and behavioral indicators associated with student stress and depression.</p>
-          <div class="tech">Python · scikit-learn · Lasso Regression</div>
-        </a>
+          <p class="tech">Python · scikit-learn · Lasso Regression</p>
+        </article>
 
-        <article class="card">
-          <div class="meta">Artificial Intelligence · 2017</div>
+        <article class="entry">
+          <p class="meta">Artificial Intelligence · 2017</p>
           <h3>Intelligent Pac-Man Agent</h3>
           <p>Implemented search and optimization strategies including A*, hill climbing, Monte Carlo Tree Search, BFS, and genetic algorithms.</p>
-          <div class="tech">Python · Search · Optimization</div>
+          <p class="tech">Python · Search · Optimization</p>
         </article>
 
-        <article class="card">
-          <div class="meta">B.E. Final Year Project · 2016–2017</div>
+        <article class="entry">
+          <p class="meta">B.E. Final Year Project · 2016–2017</p>
           <h3>X-Beats</h3>
           <p>Built a smart music player that used facial-expression analysis and task context to generate playlists aimed at improving mood and productivity.</p>
-          <div class="tech">MATLAB · Java · MySQL · Viola-Jones · AdaBoost</div>
+          <p class="tech">MATLAB · Java · MySQL · Viola-Jones · AdaBoost</p>
         </article>
       </div>
     </section>
 
     <section>
       <h2>Publication & activities</h2>
-      <div class="grid">
-        <a class="card wide" href="https://link.springer.com/chapter/10.1007/978-981-10-5523-2_13" target="_blank" rel="noopener">
-          <div class="meta">Springer LNNS · 2017</div>
-          <h3>Music Playlist Generation Using Facial Expression Analysis and Task Extraction ↗</h3>
+      <div class="entries">
+        <article class="entry">
+          <p class="meta">Springer LNNS · 2017</p>
+          <h3><a href="https://link.springer.com/chapter/10.1007/978-981-10-5523-2_13" rel="noopener">Music Playlist Generation Using Facial Expression Analysis and Task Extraction</a></h3>
           <p>A. Sen, D. Popat, H. Shah, P. Kuwor, and E. Johri.</p>
-        </a>
+        </article>
 
-        <article class="card">
-          <div class="meta">Hackathons & coding</div>
+        <article class="entry">
+          <p class="meta">Hackathons & coding</p>
           <h3>Technical activities</h3>
           <ul>
-            <li>Built a hotel-review summarization assistant at the Trivago Hackathon — New York Edition.</li>
+            <li>Built a hotel-review summarization assistant at the Trivago Hackathon (New York edition).</li>
             <li>Ranked in the Top 10 at a TopCoder coding contest in New York.</li>
           </ul>
         </article>
 
-        <article class="card">
-          <div class="meta">Outside engineering</div>
+        <article class="entry">
+          <p class="meta">Outside engineering</p>
           <h3>Martial arts</h3>
           <ul>
             <li>Participated in Karate Budokan International World Championship events.</li>
@@ -218,9 +160,10 @@
         </article>
       </div>
     </section>
-  </main>
+    </main>
 
-  <footer class="shell">© <span id="year"></span> Dhaval Popat</footer>
+    <footer class="site-footer">© <span id="year">2026</span> Dhaval Popat</footer>
+  </div>
 
   <script>
     const root = document.documentElement;

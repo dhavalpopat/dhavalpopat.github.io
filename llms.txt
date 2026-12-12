@@ -1,0 +1,55 @@
+# Dhaval Popat
+
+> Software Engineer at Microsoft (Azure Local), based in San Jose, CA. Works on cloud infrastructure, distributed systems, virtualization, reliability, and applied AI. Previously a Software Development Engineer on AWS EC2 host provisioning. MS in Computer Science from New York University.
+
+This file is a plain-text summary of dhavalpopat.com for AI agents and other automated readers. The facts below match the website.
+
+## Contact
+
+- Email: dhavalpopat10@gmail.com
+- LinkedIn: https://www.linkedin.com/in/dhavalpopat
+- GitHub: https://github.com/dhavalpopat
+- Location: San Jose, CA, USA
+
+## Pages
+
+- [Home](https://dhavalpopat.com/): selected work, experience, skills, education, and contact
+- [Archive](https://dhavalpopat.com/archive.html): earlier internships, research, academic projects, publication, and activities
+
+## Experience
+
+### Microsoft, Software Engineer II (Feb 2022 to present, Mountain View, CA / Redmond, WA)
+
+- Architected and launched Azure Local guest management, a security-first, low-privilege, event-driven microservice over Hyper-V sockets processing ~1.4M daily validations at <1 ms latency across 300K+ VMs and 20K+ clusters.
+- Led 0-to-1 design and delivery of GPU virtualization as SME for 7 teams; the reusable architecture supports 3,400+ GPU VMs for AVD, AI inference, and confidential computing. Hybrid AKS adopted it, saving 3+ months.
+- Established a multi-node CI/CD validation platform across 13 configurations and ~950 nightly tests; a RAG-powered agent automated RCA, bug filing, and draft PRs, reducing regression resolution from ~8 hours to 1 to 2 hours.
+- Built an LLM-powered PR validator using multi-sample voting and structural verification, with a 93% developer fix rate on its findings.
+- Delivered zero-downtime VM memory resizing, adopted by 700+ enterprise customers and eliminating 1,000+ maintenance windows each month.
+- Standardized Kusto/ADX self-service diagnostics and remediation, reducing MTTR by 45% across 26 engineers.
+- Scaled AI-assisted engineering by defining reusable MCP tooling, Copilot skills, and agent guardrails; mentored 6+ engineers.
+
+### Amazon Web Services, Software Development Engineer (Jul 2019 to Feb 2022, Seattle, WA)
+
+- Recovered $100M in EC2 CAPEX through fleet-wide automated remediation for unsellable host capacity, reducing a key provisioning-failure cohort by ~75%.
+- Saved $20M with an IP-state reconciliation framework processing 5M+ requests/hour that automatically repaired mismatches between authoritative inventory and provisioned host state.
+- Designed SQS-backed asynchronous workflows for long-running EC2 provisioning with end-to-end lifecycle visibility.
+- Expanded EC2 into 4 new AWS Regions by bootstrapping host-provisioning microservices.
+- Cut production investigation time by ~50% by modernizing real-time logging for a Tier-1, high-TPS EC2 host inventory service.
+
+### NYU Langone Health, Student Research Intern (Oct 2018 to May 2019, New York, NY)
+
+- Fine-tuned Faster R-CNN (Inception v2) in TensorFlow to automate webcam-based verification of tDCS headset placement for an MS clinical trial enrolling 120 patients.
+
+## Skills
+
+- Languages: Go, Python, Java, C#, JavaScript, SQL, PowerShell
+- Distributed systems: microservices, low latency, high throughput, caching, consistency models, high availability, fault tolerance
+- Cloud and platform: Azure, AWS, Kubernetes, Docker, Hyper-V, WMI, ARM / REST APIs, gRPC, CI/CD
+- AI and agents: agentic AI, MCP, RAG, LLM evaluation, agent guardrails, Copilot, autonomous CI agents
+- Data and observability: DynamoDB, RDS, PostgreSQL, MySQL, SQL Server, Azure Data Explorer, telemetry and diagnostics
+
+## Education
+
+- New York University: MS in Computer Science, 2019 (GPA 3.78/4.0)
+- University of Mumbai: BE in Information Technology, 2017
+- Publication: "Music Playlist Generation Using Facial Expression Analysis and Task Extraction", Springer LNNS: https://link.springer.com/chapter/10.1007/978-981-10-5523-2_13

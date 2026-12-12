@@ -8,22 +8,26 @@ Personal portfolio for **Dhaval Popat**, a software engineer focused on cloud in
 
 ## Structure
 
+- `assets/site.css` — shared styles
 - `index.html` — curated homepage with selected work, experience, skills, education, and contact information
 - `archive.html` — earlier internships, research, academic projects, publications, and activities
-- `images/dhaval/dhaval-portrait.png` — portrait
-- `images/dhaval/favicon.svg` — site favicon
+- `images/dhaval/dhaval-portrait.webp` — portrait (840×1050, about 2× its display size)
+- `images/dhaval/og-image.jpg` — 1200×630 social preview image for link unfurls
+- `images/dhaval/favicon.svg` — site favicon (flat teal "DP" mark, matching the nav)
+- `favicon.ico`, `apple-touch-icon.png`, `images/dhaval/favicon-32.png`, `icon-192.png`, `icon-512.png`, `site.webmanifest` — icon fallbacks for older browsers, iOS, and Android home screens
+- `llms.txt` — plain-text profile for AI agents (keep it in sync with the homepage)
+- `robots.txt` and `sitemap.xml` — crawler hints
 
 ## Design
 
 The site is intentionally lightweight and framework-free:
 
-- semantic HTML
-- responsive CSS
-- small vanilla JavaScript enhancements
-- dark/light theme
-- accessible keyboard interaction
-- reduced-motion support
-- modal project details for selected work
+- semantic HTML, readable without JavaScript
+- one shared stylesheet, `assets/site.css`, used by both pages
+- calm, flat visual style: one accent color, no gradients, glows, or scroll animations
+- project details shown on the page rather than in popups, so recruiters and crawlers see them
+- dark/light theme that follows the system setting, with a manual toggle
+- accessible keyboard interaction and a skip link
 
 There is no build step or package dependency.
 
@@ -51,7 +55,7 @@ When adding new work:
 
 1. Keep the homepage selective.
 2. Prefer measurable impact, architecture, and ownership over long task lists.
-3. Add deeper context to the Selected Work dialogs when it helps explain a project.
+3. Keep each Selected Work card to a short paragraph plus a few facts, and show each headline number only once.
 4. Move older or lower-priority material to `archive.html` rather than expanding the homepage indefinitely.
 
 ## Contact
