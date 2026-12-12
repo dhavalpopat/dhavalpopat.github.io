@@ -1,18 +1,5 @@
 /* Shared styles for dhavalpopat.com: calm, single column, text first. */
 :root {
-  color-scheme: dark;
-  --bg: #090d18;
-  --surface: #10172a;
-  --text: #f2f5fa;
-  --muted: #aab4c7;
-  --faint: #7d889c;
-  --line: rgba(255,255,255,.09);
-  --accent: #7ee7d2;
-  --max: 67.5rem;   /* 1080px at default size */
-  --read: 47.5rem;  /* 760px */
-}
-
-:root[data-theme="light"] {
   color-scheme: light;
   --bg: #f6f8fc;
   --surface: #ffffff;
@@ -21,7 +8,21 @@
   --faint: #7c8696;
   --line: rgba(17,24,39,.10);
   --accent: #087f6b;
+  --max: 67.5rem;   /* 1080px at default size */
+  --read: 47.5rem;  /* 760px */
 }
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #090d18;
+  --surface: #10172a;
+  --text: #f2f5fa;
+  --muted: #aab4c7;
+  --faint: #7d889c;
+  --line: rgba(255,255,255,.09);
+  --accent: #7ee7d2;
+}
+
 
 * { box-sizing: border-box; }
 

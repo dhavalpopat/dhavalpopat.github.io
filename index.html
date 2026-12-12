@@ -6,7 +6,7 @@
 
   <title>Dhaval Popat | Software Engineer | Cloud, Distributed Systems, AI</title>
   <meta name="description" content="Dhaval Popat is a software engineer at Microsoft focused on cloud infrastructure, distributed systems, virtualization, reliability, and applied AI systems. Formerly AWS EC2." />
-  <meta name="theme-color" content="#090d18" />
+  <meta name="theme-color" content="#f6f8fc" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Dhaval Popat | Software Engineer" />
@@ -34,9 +34,8 @@
 
   <script>
     (() => {
-      const saved = localStorage.getItem("theme");
-      const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
-      document.documentElement.dataset.theme = saved || (prefersLight ? "light" : "dark");
+      // Light by default on every device; the toggle saves a visitor's choice.
+      document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
     })();
   </script>
 

@@ -26,7 +26,7 @@ The site is intentionally lightweight and framework-free:
 - one shared stylesheet, `assets/site.css`, used by both pages
 - calm, flat visual style: one accent color, no gradients, glows, or scroll animations
 - project details shown on the page rather than in popups, so recruiters and crawlers see them
-- dark/light theme that follows the system setting, with a manual toggle
+- light theme by default on every device, with a dark-mode toggle that remembers the visitor's choice
 - accessible keyboard interaction and a skip link
 
 There is no build step or package dependency.

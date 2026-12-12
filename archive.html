@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Archive | Dhaval Popat</title>
   <meta name="description" content="Earlier internships, research, academic projects, publications, and activities from Dhaval Popat." />
-  <meta name="theme-color" content="#090d18" />
+  <meta name="theme-color" content="#f6f8fc" />
   <link rel="canonical" href="https://dhavalpopat.com/archive.html" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/svg+xml" href="/images/dhaval/favicon.svg" />
@@ -14,9 +14,8 @@
   <link rel="manifest" href="/site.webmanifest" />
   <script>
     (() => {
-      const saved = localStorage.getItem("theme");
-      const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
-      document.documentElement.dataset.theme = saved || (prefersLight ? "light" : "dark");
+      // Light by default on every device; the toggle saves a visitor's choice.
+      document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
     })();
   </script>
   <link rel="stylesheet" href="./assets/site.css" />
