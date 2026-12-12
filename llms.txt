@@ -14,7 +14,7 @@ This file is a plain-text summary of dhavalpopat.com for AI agents and other aut
 ## Pages
 
 - [Home](https://dhavalpopat.com/): selected work, experience, skills, education, and contact
-- [Archive](https://dhavalpopat.com/archive.html): earlier internships, research, academic projects, publication, and activities
+- [Archive](https://dhavalpopat.com/archive.html): academic and personal projects, publication, and activities
 
 ## Experience
 
@@ -39,6 +39,12 @@ This file is a plain-text summary of dhavalpopat.com for AI agents and other aut
 ### NYU Langone Health, Student Research Intern (Oct 2018 to May 2019, New York, NY)
 
 - Fine-tuned Faster R-CNN (Inception v2) in TensorFlow to automate webcam-based verification of tDCS headset placement for an MS clinical trial enrolling 120 patients.
+
+### Earlier internships
+
+- Zebra Technologies, Software Engineering Intern (Summer 2018): modernized a legacy desktop workflow into an ASP.NET MVC web app for inventory-order processing, improving user productivity by ~65%.
+- NYU Langone Health, Student Research Intern (Feb 2018 to May 2018): built a desktop app helping cognitively impaired patients communicate through text and voice.
+- Drishti Group, Computer Vision Intern (Summer 2017): real-time person detection and tracking for deep-sea surveillance (85%+ accuracy) and a facial-recognition attendance system (90%+ accuracy).
 
 ## Skills
 
