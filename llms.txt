@@ -1,8 +1,8 @@
 # Dhaval Popat
 
-> Software Engineer II at Microsoft (Azure Local), based in San Jose, CA. Works on cloud infrastructure, distributed systems, virtualization, reliability, and applied AI. Previously a Software Development Engineer on AWS EC2 host provisioning. MS in Computer Science from New York University.
+> Software Engineer at Microsoft (Azure Local), based in San Jose, CA. Works on cloud infrastructure, distributed systems, virtualization, reliability, and applied AI. Previously a Software Development Engineer on AWS EC2 host provisioning. MS in Computer Science from New York University.
 
-This file is a plain-text summary of dhavalpopat.com for AI agents and other automated readers. The facts below match the website and résumé.
+This file is a plain-text summary of dhavalpopat.com for AI agents and other automated readers. The facts below match the website.
 
 ## Contact
 
@@ -14,7 +14,6 @@ This file is a plain-text summary of dhavalpopat.com for AI agents and other aut
 ## Pages
 
 - [Home](https://dhavalpopat.com/): selected work, experience, skills, education, and contact
-- [Résumé (PDF)](https://dhavalpopat.com/resume/Dhaval-Popat-Resume.pdf): one-page résumé
 - [Archive](https://dhavalpopat.com/archive.html): earlier internships, research, academic projects, publication, and activities
 
 ## Experience
