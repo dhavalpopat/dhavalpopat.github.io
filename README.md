@@ -10,8 +10,12 @@ Personal portfolio for **Dhaval Popat**, a software engineer focused on cloud in
 
 - `index.html` — curated homepage with selected work, experience, skills, education, and contact information
 - `archive.html` — earlier internships, research, academic projects, publications, and activities
-- `images/dhaval/dhaval-portrait.png` — portrait
+- `images/dhaval/dhaval-portrait.webp` — portrait (840×1050, about 2× its display size)
+- `images/dhaval/og-image.jpg` — 1200×630 social preview image for link unfurls
 - `images/dhaval/favicon.svg` — site favicon
+- `resume/Dhaval-Popat-Resume.pdf` — résumé linked from the nav, hero, and contact section
+- `llms.txt` — plain-text profile for AI agents (keep it in sync with the homepage and résumé)
+- `robots.txt` and `sitemap.xml` — crawler hints
 
 ## Design
 

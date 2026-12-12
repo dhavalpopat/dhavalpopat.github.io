@@ -12,9 +12,21 @@
   <meta property="og:title" content="Dhaval Popat | Software Engineer" />
   <meta property="og:description" content="Cloud infrastructure, distributed systems, virtualization, reliability, and applied AI systems." />
   <meta property="og:url" content="https://dhavalpopat.com/" />
+  <meta property="og:site_name" content="Dhaval Popat" />
+  <meta property="og:image" content="https://dhavalpopat.com/images/dhaval/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Dhaval Popat, Software Engineer II at Microsoft" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dhaval Popat | Software Engineer" />
+  <meta name="twitter:description" content="Cloud infrastructure, distributed systems, virtualization, reliability, and applied AI systems." />
+  <meta name="twitter:image" content="https://dhavalpopat.com/images/dhaval/og-image.jpg" />
+  <meta name="author" content="Dhaval Popat" />
 
   <link rel="canonical" href="https://dhavalpopat.com/" />
   <link rel="icon" type="image/svg+xml" href="./images/dhaval/favicon.svg" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text profile for AI agents" />
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 
   <script>
     (() => {
@@ -189,7 +201,7 @@
     }
 
     .hero-name {
-      margin-bottom: 8px;
+      margin: 0 0 8px;
       font-size: clamp(2rem, 3.4vw, 2.75rem);
       line-height: 1;
       letter-spacing: -.045em;
@@ -222,7 +234,7 @@
       box-shadow: 0 0 0 5px var(--accent-soft);
     }
 
-    h1 {
+    .hero-tagline {
       max-width: 860px;
       margin: 18px 0 18px;
       font-size: clamp(2.75rem, 5.4vw, 5.15rem);
@@ -793,7 +805,7 @@
       nav { padding-left: 12px; }
       .brand span:last-child { display: none; }
       .hero { padding-top: 52px; }
-      h1 { font-size: clamp(2.45rem, 12.5vw, 4rem); }
+      .hero-tagline { font-size: clamp(2.45rem, 12.5vw, 4rem); }
       .hero-panel { grid-template-columns: 1fr 1fr; }
       .mini-card { padding: 18px; }
       .mini-card strong { font-size: 1.35rem; }
@@ -820,21 +832,72 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Dhaval Popat",
-    "url": "https://dhavalpopat.com/",
-    "jobTitle": "Software Engineer II",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Microsoft"
-    },
-    "alumniOf": [
-      {"@type": "CollegeOrUniversity", "name": "New York University"},
-      {"@type": "CollegeOrUniversity", "name": "University of Mumbai"}
-    ],
-    "sameAs": [
-      "https://www.linkedin.com/in/dhavalpopat",
-      "https://github.com/dhavalpopat"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://dhavalpopat.com/#website",
+        "url": "https://dhavalpopat.com/",
+        "name": "Dhaval Popat",
+        "about": {"@id": "https://dhavalpopat.com/#person"}
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://dhavalpopat.com/#profile",
+        "url": "https://dhavalpopat.com/",
+        "name": "Dhaval Popat | Software Engineer",
+        "isPartOf": {"@id": "https://dhavalpopat.com/#website"},
+        "mainEntity": {"@id": "https://dhavalpopat.com/#person"}
+      },
+      {
+        "@type": "Person",
+        "@id": "https://dhavalpopat.com/#person",
+        "name": "Dhaval Popat",
+        "url": "https://dhavalpopat.com/",
+        "image": "https://dhavalpopat.com/images/dhaval/dhaval-portrait.webp",
+        "email": "mailto:dhavalpopat10@gmail.com",
+        "description": "Software engineer at Microsoft (Azure Local) focused on cloud infrastructure, distributed systems, virtualization, reliability, and applied AI. Formerly AWS EC2.",
+        "jobTitle": "Software Engineer II",
+        "worksFor": {"@type": "Organization", "name": "Microsoft", "url": "https://www.microsoft.com/"},
+        "address": {"@type": "PostalAddress", "addressLocality": "San Jose", "addressRegion": "CA", "addressCountry": "US"},
+        "hasOccupation": [
+          {
+            "@type": "Occupation",
+            "name": "Software Engineer II",
+            "description": "Azure Local at Microsoft: guest management, GPU virtualization, AI-assisted CI/CD, and platform reliability. Feb 2022 to present.",
+            "skills": "Distributed systems, virtualization, Hyper-V, GPU virtualization, RAG, LLM agents, MCP, reliability engineering"
+          },
+          {
+            "@type": "Occupation",
+            "name": "Software Development Engineer",
+            "description": "AWS EC2 host provisioning: fleet-wide remediation, IP-state reconciliation, regional expansion. Jul 2019 to Feb 2022.",
+            "skills": "Large-scale distributed systems, AWS, SQS, DynamoDB, reconciliation, observability"
+          }
+        ],
+        "alumniOf": [
+          {"@type": "CollegeOrUniversity", "name": "New York University", "url": "https://www.nyu.edu/"},
+          {"@type": "CollegeOrUniversity", "name": "University of Mumbai"},
+          {"@type": "Organization", "name": "Amazon Web Services", "url": "https://aws.amazon.com/"}
+        ],
+        "hasCredential": [
+          {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Master of Science in Computer Science", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "New York University"}},
+          {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Bachelor of Engineering in Information Technology", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "University of Mumbai"}}
+        ],
+        "knowsAbout": [
+          "Cloud infrastructure", "Distributed systems", "Virtualization", "GPU virtualization", "Hyper-V",
+          "Azure", "AWS", "Kubernetes", "Reliability engineering", "Retrieval-augmented generation",
+          "LLM agents", "Model Context Protocol", "CI/CD", "Go", "Python", "Java", "C#"
+        ],
+        "subjectOf": {
+          "@type": "DigitalDocument",
+          "name": "Dhaval Popat résumé",
+          "encodingFormat": "application/pdf",
+          "url": "https://dhavalpopat.com/resume/Dhaval-Popat-Resume.pdf"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/dhavalpopat",
+          "https://github.com/dhavalpopat"
+        ]
+      }
     ]
   }
   </script>
@@ -857,6 +920,7 @@
           <a href="#skills">Skills</a>
           <a href="#education">Education</a>
           <a href="./archive.html">Archive</a>
+          <a href="./resume/Dhaval-Popat-Resume.pdf" target="_blank" rel="noopener" type="application/pdf">Résumé</a>
           <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">◐</button>
         </div>
       </nav>
@@ -866,12 +930,12 @@
   <main id="main">
     <section class="shell hero" id="top">
       <div>
-        <div class="hero-name"><span class="hero-intro">Hi, I’m</span> Dhaval Popat.</div>
+        <h1 class="hero-name"><span class="hero-intro">Hi, I’m</span> Dhaval Popat.</h1>
         <div class="eyebrow"><span class="status-dot"></span> Software Engineer @ Microsoft · San Jose, CA</div>
 
-        <h1>
+        <p class="hero-tagline">
           I build cloud systems that <span class="gradient">scale</span> and AI systems that turn complex problems into reliable software.
-        </h1>
+        </p>
 
         <p class="hero-copy">
           I work across distributed systems, cloud infrastructure, virtualization, reliability, and applied AI.
@@ -880,14 +944,15 @@
 
         <div class="hero-actions">
           <a class="btn primary" href="#experience">View experience <span aria-hidden="true">↓</span></a>
-                    <a class="btn secondary" href="https://www.linkedin.com/in/dhavalpopat" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn secondary" href="./resume/Dhaval-Popat-Resume.pdf" target="_blank" rel="noopener" type="application/pdf">Résumé (PDF) ↗</a>
+          <a class="btn secondary" href="https://www.linkedin.com/in/dhavalpopat" target="_blank" rel="noopener">LinkedIn ↗</a>
           <a class="btn secondary" href="https://github.com/dhavalpopat" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
       </div>
 
       <aside class="hero-side" aria-label="About Dhaval and career highlights">
         <div class="portrait-card">
-          <img src="./images/dhaval/dhaval-portrait.png" alt="Dhaval Popat" />
+          <img src="./images/dhaval/dhaval-portrait.webp" alt="Portrait of Dhaval Popat" width="840" height="1050" fetchpriority="high" decoding="async" />
           <div class="portrait-caption">
             <span class="status-dot"></span>
             <span>Cloud · Distributed Systems · AI</span>
@@ -1168,6 +1233,7 @@
         </div>
         <div class="contact-links">
           <a class="btn primary" href="mailto:dhavalpopat10@gmail.com">Email me</a>
+          <a class="btn secondary" href="./resume/Dhaval-Popat-Resume.pdf" target="_blank" rel="noopener" type="application/pdf">Résumé (PDF) ↗</a>
           <a class="btn secondary" href="https://www.linkedin.com/in/dhavalpopat" target="_blank" rel="noopener">LinkedIn ↗</a>
           <a class="btn secondary" href="https://github.com/dhavalpopat" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
