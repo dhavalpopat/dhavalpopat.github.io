@@ -120,6 +120,7 @@ h3 { margin: 0 0 8px; font-size: 1.15rem; line-height: 1.35; font-weight: 600; l
 .timeline > li:last-child { padding-bottom: 0; }
 .when { color: var(--faint); font-size: .9rem; padding-top: 2px; font-variant-numeric: tabular-nums; }
 .timeline h3 { margin-bottom: 2px; }
+.timeline h3 + ul { margin-top: 8px; }
 .where { margin: 0 0 10px; color: var(--muted); font-size: .92rem; }
 .timeline ul { margin: 0; padding-left: 1.15rem; color: var(--muted); }
 .timeline li li + li { margin-top: 6px; }
